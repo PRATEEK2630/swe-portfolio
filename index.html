@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 
@@ -2101,6 +2100,7 @@
       }, 1600);
     });
 
+
     /* ─── NAME ANIMATION ─── */
     function initName() {
       function fill(id, text, baseDelay) {
@@ -2110,12 +2110,12 @@
           const s = document.createElement('span');
           s.className = 'ch';
           s.textContent = ch;
-          s.style.animationDelay = (baseDelay + i * 0.055) + 's';
+          s.style.animationDelay = (baseDelay + i * 0.05) + 's';
           el.appendChild(s);
         });
       }
-      fill('n1', 'PRATEEK', 1.6);
-      fill('n2', 'RAUT', 2.0);
+      fill('n1', 'PRATEEK', 0.1);
+      fill('n2', 'RAUT', 0.4);
     }
 
     /* ─── CURSOR ─── */
